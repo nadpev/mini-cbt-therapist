@@ -1,0 +1,22 @@
+# Node / Vite
+web/node_modules
+web/dist
+
+# Python
+api/.venv
+__pycache__/
+*.pyc
+
+# Env
+*.env
+.env
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv

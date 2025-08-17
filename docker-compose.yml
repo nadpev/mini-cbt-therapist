@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ./infra
+      dockerfile: Dockerfile.api
+    env_file:
+      - api/.env.example
+    volumes:
+      - ./api:/app
+    ports:
+      - "8000:8000"
+    depends_on: []
+  web:
+    build:
+      context: ./infra
+      dockerfile: Dockerfile.web
+    env_file:
+      - web/.env.example
+    volumes:
+      - ./web:/app
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
